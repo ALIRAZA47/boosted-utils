@@ -1,0 +1,9 @@
+{
+  "buildCommand": "cd .. && npm install && npm run build && cd docs && npm install && npm run build:local",
+  "outputDirectory": "dist",
+  "devCommand": "npm run dev",
+  "installCommand": "npm install",
+  "framework": "vite",
+  "rootDirectory": "docs"
+}
+
